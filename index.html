@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Baby Boy 21st Day Celebration — The Mishra Family</title>
+  <meta name="description" content="The Mishra Family joyfully invites you to the 21st Day Ceremony of their beloved Baby Boy on 27 July 2026 at Palara, Jaraka." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Dancing+Script:wght@400;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Animated canvas layers -->
+  <div class="bg-overlay"></div>
+  <canvas id="particleCanvas"></canvas>
+  <div class="balloons-container" id="balloonsContainer"></div>
+  <canvas id="confettiCanvas"></canvas>
+
+  <main class="main-wrapper">
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="hero">
+      <div class="hero-inner">
+
+        <!-- Decorative rings -->
+        <div class="deco-ring ring-1"></div>
+        <div class="deco-ring ring-2"></div>
+        <div class="sparkle-ring">
+          <div class="sparkle" style="--i:1"></div><div class="sparkle" style="--i:2"></div>
+          <div class="sparkle" style="--i:3"></div><div class="sparkle" style="--i:4"></div>
+          <div class="sparkle" style="--i:5"></div><div class="sparkle" style="--i:6"></div>
+          <div class="sparkle" style="--i:7"></div><div class="sparkle" style="--i:8"></div>
+        </div>
+
+        <!-- Baby Photo -->
+        <div class="baby-photo-container animate-in" id="babyPhoto">
+          <div class="photo-glow"></div>
+          <div class="photo-frame">
+            <img src="public/baby.jpg" alt="Baby Boy Mishra" class="baby-photo" />
+          </div>
+          <div class="photo-orbit">
+            <div class="orbit-star" style="--a:0deg">⭐</div>
+            <div class="orbit-star" style="--a:45deg">✨</div>
+            <div class="orbit-star" style="--a:90deg">🌟</div>
+            <div class="orbit-star" style="--a:135deg">⭐</div>
+            <div class="orbit-star" style="--a:180deg">✨</div>
+            <div class="orbit-star" style="--a:225deg">🌟</div>
+            <div class="orbit-star" style="--a:270deg">⭐</div>
+            <div class="orbit-star" style="--a:315deg">✨</div>
+          </div>
+        </div>
+
+        <!-- Hero Text -->
+        <div class="hero-badge animate-in delay-1"><span class="badge-text">✦ 21st Day Ceremony ✦</span></div>
+        <div class="hero-family animate-in delay-2">
+          <p class="family-name">THE MISHRA FAMILY</p>
+          <p class="family-subtitle">Joyfully celebrates the arrival of their</p>
+        </div>
+        <h1 class="hero-title animate-in delay-3">
+          <span class="title-line">Blessed with a</span>
+          <span class="title-highlight">Baby Boy</span>
+        </h1>
+        <div class="hero-divider animate-in delay-4">
+          <span class="divider-line"></span>
+          <span class="divider-icon">🍼</span>
+          <span class="divider-line"></span>
+        </div>
+        <p class="hero-tagline animate-in delay-4">A tiny miracle has arrived, filling our hearts with endless joy</p>
+
+        <!-- Quick Info Pills -->
+        <div class="hero-pills animate-in delay-5">
+          <div class="pill">📅 27 July 2026</div>
+          <div class="pill">⏰ 12:00 PM</div>
+          <div class="pill">📍 Palara, Jaraka</div>
+        </div>
+
+        <div class="scroll-hint animate-in delay-5">
+          <span>Scroll to discover</span>
+          <div class="scroll-arrow"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== INVITATION CARD ===== -->
+    <section class="invitation-section" id="invitation">
+      <div class="section-container">
+
+        <div class="section-header animate-slide-up">
+          <div class="section-badge">💌 You're Invited</div>
+          <h2 class="section-title">Join Our Celebration</h2>
+          <p class="section-sub">Your presence and blessings make this day truly complete</p>
+        </div>
+
+        <div class="invitation-card animate-slide-up delay-1">
+          <div class="card-glow-border">
+            <div class="card-inner">
+              <div class="card-top-deco">
+                <span class="deco-star">✦</span><span class="deco-line"></span><span class="deco-star">✦</span>
+              </div>
+
+              <!-- Side by side: photo + text -->
+              <div class="card-body-row">
+                <div class="card-photo-col">
+                  <div class="card-photo-wrap">
+                    <img src="public/baby.jpg" alt="Baby Boy" class="card-baby-img" />
+                    <div class="card-photo-badge">👶 Baby Boy</div>
+                  </div>
+                </div>
+                <div class="card-text-col">
+                  <p class="invite-intro">Together with proud parents</p>
+                  <h3 class="parents-name">Plaban Mishra<br/>&amp; Pratima Mishra</h3>
+                  <p class="invite-body">we warmly invite you to grace this joyous occasion with your presence and heartfelt blessings.</p>
+                  <div class="invite-event-name">
+                    <span class="event-icon">🎉</span>
+                    <span>21st Day Celebration</span>
+                    <span class="event-icon">🎉</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card-bottom-deco">
+                <span class="deco-star">✦</span><span class="deco-line"></span><span class="deco-star">✦</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EVENT DETAILS ===== -->
+    <section class="details-section" id="details">
+      <div class="section-container">
+        <div class="section-header animate-slide-up">
+          <div class="section-badge">📋 Event Details</div>
+          <h2 class="section-title">When &amp; Where</h2>
+          <p class="section-sub">Mark your calendars and join us for this special day</p>
+        </div>
+
+        <div class="details-grid">
+          <div class="detail-card animate-float-in delay-1">
+            <div class="detail-card-inner">
+              <div class="detail-icon-wrap"><div class="detail-icon">📅</div></div>
+              <h3 class="detail-label">Date</h3>
+              <p class="detail-value">27th July 2026</p>
+              <p class="detail-sub">Sunday</p>
+            </div>
+          </div>
+          <div class="detail-card highlight animate-float-in delay-2">
+            <div class="detail-card-inner">
+              <div class="detail-icon-wrap"><div class="detail-icon">⏰</div></div>
+              <h3 class="detail-label">Time</h3>
+              <p class="detail-value">12:00 PM</p>
+              <p class="detail-sub">Onwards</p>
+            </div>
+          </div>
+          <div class="detail-card animate-float-in delay-3">
+            <div class="detail-card-inner">
+              <div class="detail-icon-wrap"><div class="detail-icon">📍</div></div>
+              <h3 class="detail-label">Venue</h3>
+              <p class="detail-value">Palara</p>
+              <p class="detail-sub">Jaraka, Odisha</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Countdown -->
+        <div class="countdown-wrapper animate-slide-up delay-4">
+          <h3 class="countdown-title">✨ Counting down to the big day ✨</h3>
+          <div class="countdown-grid">
+            <div class="countdown-item"><div class="countdown-num" id="countDays">00</div><div class="countdown-label">Days</div></div>
+            <div class="countdown-sep">:</div>
+            <div class="countdown-item"><div class="countdown-num" id="countHours">00</div><div class="countdown-label">Hours</div></div>
+            <div class="countdown-sep">:</div>
+            <div class="countdown-item"><div class="countdown-num" id="countMins">00</div><div class="countdown-label">Minutes</div></div>
+            <div class="countdown-sep">:</div>
+            <div class="countdown-item"><div class="countdown-num" id="countSecs">00</div><div class="countdown-label">Seconds</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== MAP SECTION ===== -->
+    <section class="map-section" id="location">
+      <div class="section-container">
+        <div class="section-header animate-slide-up">
+          <div class="section-badge">🗺️ Find Us Here</div>
+          <h2 class="section-title">Venue Location</h2>
+          <p class="section-sub">Palara Village, Jaraka, Jajpur District, Odisha</p>
+        </div>
+
+        <div class="map-wrapper animate-slide-up delay-1">
+          <div class="map-card">
+            <!-- Address strip -->
+            <div class="map-address-strip">
+              <div class="map-addr-item">
+                <span class="map-addr-icon">📍</span>
+                <div>
+                  <strong>Palara, Jaraka</strong>
+                  <span>Jajpur, Odisha, India</span>
+                </div>
+              </div>
+              <a href="https://maps.app.goo.gl/LSJ2FGCqG3sa9BYo8" target="_blank" class="map-open-btn">
+                Open in Google Maps ↗
+              </a>
+            </div>
+            <!-- Embedded Map -->
+            <div class="map-embed-container">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3737.521876352932!2d86.1306354!3d20.6698651!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a193b003a27db59%3A0xbcc0e5132dd5de4f!2sPalara%20Ground!5e0!3m2!1sen!2sin!4v1721921389868!5m2!1sen!2sin"
+                width="100%"
+                height="100%"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Venue Location - Palara, Jaraka">
+              </iframe>
+            </div>
+            <!-- Directions hint -->
+            <div class="map-directions-row">
+              <div class="map-dir-item">🚗 Drive via NH-16, exit at Jaraka</div>
+              <div class="map-dir-item">🚂 Nearest railway: Jajpur Keonjhar Road</div>
+              <div class="map-dir-item">✈️ Nearest airport: Bhubaneswar (90 km)</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== GALLERY / BABY HIGHLIGHT ===== -->
+    <section class="gallery-section" id="gallery">
+      <div class="section-container">
+        <div class="section-header animate-slide-up">
+          <div class="section-badge">📸 Our Little Star</div>
+          <h2 class="section-title">Meet the Baby Boy</h2>
+          <p class="section-sub">Our heart, our joy, our greatest blessing</p>
+        </div>
+        <div class="gallery-hero animate-slide-up delay-1">
+          <div class="gallery-photo-frame">
+            <img src="public/baby.jpg" alt="Baby Boy Mishra" class="gallery-photo" />
+            <div class="gallery-overlay">
+              <div class="gallery-badge-row">
+                <span class="gbadge">💙 Baby Boy</span>
+                <span class="gbadge">⚓ Little Sailor</span>
+                <span class="gbadge">🌟 Our Star</span>
+              </div>
+            </div>
+          </div>
+          <div class="gallery-text">
+            <div class="gallery-quote-wrap">
+              <p class="gallery-quote">"A baby is a blessing, a gift from heaven above, a precious little angel to cherish and to love."</p>
+            </div>
+            <div class="gallery-stats">
+              <div class="gstat">
+                <div class="gstat-num">21</div>
+                <div class="gstat-label">Days Old</div>
+              </div>
+              <div class="gstat-divider"></div>
+              <div class="gstat">
+                <div class="gstat-num">∞</div>
+                <div class="gstat-label">Love Received</div>
+              </div>
+              <div class="gstat-divider"></div>
+              <div class="gstat">
+                <div class="gstat-num">1</div>
+                <div class="gstat-label">Family Complete</div>
+              </div>
+            </div>
+            <div class="gallery-tags">
+              <span class="gtag">🍼 Feeding Champion</span>
+              <span class="gtag">😴 Sleep Expert</span>
+              <span class="gtag">💙 Fashion Icon</span>
+              <span class="gtag">⚓ Already Stylish</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== WITH LOVE ===== -->
+    <section class="love-section" id="love">
+      <div class="section-container">
+
+        <div class="love-card animate-slide-up">
+          <div class="love-balloons-deco">
+            <div class="lb" style="--c:#F9C74F;--d:0s;--l:10%">🎈</div>
+            <div class="lb" style="--c:#90E0EF;--d:0.3s;--l:25%">🎈</div>
+            <div class="lb" style="--c:#FFADB0;--d:0.6s;--l:75%">🎈</div>
+            <div class="lb" style="--c:#C77DFF;--d:0.9s;--l:88%">🎈</div>
+          </div>
+          <div class="love-content">
+            <p class="love-script">With Love,</p>
+            <div class="love-names">
+              <div class="love-name-item">
+                <span class="love-name-icon">🙏</span>
+                <span class="love-name-text">Mr. Prasanna Mishra &amp; Mrs. Minakhi Mishra</span>
+              </div>
+              <div class="love-name-divider">— &amp; —</div>
+              <div class="love-name-item">
+                <span class="love-name-icon">🙏</span>
+                <span class="love-name-text">Mr. Ashok Mishra &amp; Mrs. Manasi Mishra</span>
+              </div>
+            </div>
+            <p class="love-role">Proud Grandparents</p>
+          </div>
+        </div>
+
+        <div class="footer-message animate-slide-up delay-2">
+          <div class="heart-row">
+            <span class="heart-anim" style="--d:0s">💙</span>
+            <span class="heart-anim" style="--d:0.2s">💛</span>
+            <span class="heart-anim" style="--d:0.4s">💙</span>
+            <span class="heart-anim" style="--d:0.6s">💛</span>
+            <span class="heart-anim" style="--d:0.8s">💙</span>
+          </div>
+          <p class="footer-quote">"Every child begins the world anew."</p>
+          <p class="footer-family">— The Mishra Family</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <p class="footer-top">🍼 Baby Boy's 21st Day Ceremony 🍼</p>
+        <p class="footer-details">27 July 2026 • 12:00 PM Onwards • Palara, Jaraka</p>
+        <p class="footer-family-tag">With Love — The Mishra Family</p>
+      </div>
+    </footer>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
